@@ -1,0 +1,6 @@
+python-telegram-bot
+aiogram
+pyrogram
+tgcrypto
+pyTelegramBotAPI
+telethon
